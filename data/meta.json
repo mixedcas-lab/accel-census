@@ -1,21 +1,21 @@
 {
  "title": "AI Accelerator Census",
  "source": "IEEE Xplore API (records collected by adc-census); ACM proceedings from Crossref and OpenAlex",
- "updated": "2026-11-15",
+ "updated": "2026-11-18",
  "coverage_from": "2012-01",
  "coverage_to": "2026-11",
- "total": 5234,
- "core": 4555,
+ "total": 5275,
+ "core": 4593,
  "by_venue": {
-  "TC": 185,
+  "TC": 186,
   "TCAS-I": 418,
   "TVLSI": 347,
   "JSSC": 326,
   "TCAD": 438,
   "IEEE Micro": 97,
   "JETCAS": 172,
-  "DAC": 578,
-  "ISCA": 126,
+  "DAC": 614,
+  "ISCA": 127,
   "VLSI": 179,
   "DATE": 466,
   "CICC": 109,
@@ -29,9 +29,9 @@
   "ESSCIRC": 90
  },
  "by_type": {
-  "CIM/PIM": 1758,
-  "Digital": 2797
+  "CIM/PIM": 1773,
+  "Digital": 2820
  },
- "silicon": 1352,
- "last_run_new": 26
+ "silicon": 1355,
+ "last_run_new": 41
 }
